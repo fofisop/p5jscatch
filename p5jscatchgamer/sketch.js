@@ -2,6 +2,8 @@
 
 /* VARIABLES */
 let catcher, fallingObject;
+let score = 0;
+
 
 /* PRELOAD LOADS FILES */
 function preload(){
@@ -41,6 +43,9 @@ if (fallingObject.y >= height){
   fallingObject.y = 0;
   fallingObject.x = random(width);
   fallingObject.vel.y = random(1,5);
+  score = score - 1;
+
+
 }
 //Move catcher
 if(kb.pressing("left")){
@@ -65,7 +70,20 @@ catcher.vel.x = 3;
     fallingObject.x = random(20, width - 20); 
     fallingObject.vel.x = 0;    
      fallingObject.vel.y = random(1,5);
+     score=score + 1;
 
+
+  }
+  fill(0,128,128);
+  textSize(20);
+  text(score,26,37);
+
+  if (score<0){
+     catcher.x = -700;
+    fallingObject.y = -700;
+     
+    text("You Lose", 160, 200);
+    text("Feel free to try again!",120,220);
   }
 }
 
