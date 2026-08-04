@@ -52,7 +52,7 @@ function draw() {
   text("Move the \ncatcher with the \nleft and right \narrow keys to \ncatch the falling \nobject. In this fire\n vs ice game, don't\n get burnt!", width-100, 20);
 
   
-//if fallingObject reaches the bottom, move back to random position at top
+//if fallingObject reaches the bot tom, move back to random position at top
 if (fallingObject.y >= height){
   fallingObject.y = 0;
   fallingObject.x = random(width);
@@ -95,7 +95,7 @@ catcher.vel.x = 3;
   if (score<0){
      catcher.x = -700;
     fallingObject.y = -700;
-     fill(128, 0, 32);
+     fill("#ffffff");
     text("You Lose", 160, 200);
     text("Feel free to try again!",120,220);
 
