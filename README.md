@@ -3,4 +3,5 @@ Why did I make  this: Because I liked the tutorial I used in another project, an
 What did I learn: I learned about p5js play movement dynamics for the first time, and lots of new things about sprites, and how to create a game with moving components like this one. 
 How to use this project:
 Start the game --> Move the arrow keys left and right to move the ice block on the bottom of the screen --> Catch the fireball falling from the ceiling to get a points _-> If it falls through the floor, you lose a point. --> Don't let your points reach below 0, or you lose.
+The stack: I used p5js, p5play, and html.
 
