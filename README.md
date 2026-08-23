@@ -1,4 +1,4 @@
-I used some starter code from a tutorial! Also used a similar tutorial for another project I made. The assets are made by me.
+I used some starter code from a tutorial! Also used a similar tutorial for another project I made. The assets are made by me. It is a move and catch game in the theme of fire and ice.
 
 ## Why did I make this:
 
