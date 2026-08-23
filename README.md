@@ -1,4 +1,4 @@
-   I used some starter code from a tutorial! Also used a similar tutorial for another project I made. The assets are made by me.
+I used some starter code from a tutorial! Also used a similar tutorial for another project I made. The assets are made by me.
 
 ## Why did I make this:
 
@@ -10,9 +10,9 @@ It also wanted me to use camelCase so that I can also find my code easier. Which
 
 I learned about p5js play movement dynamics for the first time, and lots of new things about sprites, and how to create a game with moving components like this one.
 
-##How to use this project:
+## How to use this project:
 
 Start the game --> Move the arrow keys left and right to move the ice block on the bottom of the screen --> Catch the fireball falling from the ceiling to get a points _-> If it falls through the floor, you lose a point. --> Don't let your points reach below 0, or you lose.
 
-##The stack:
+## The stack:
 I used p5js, p5play, and html.
